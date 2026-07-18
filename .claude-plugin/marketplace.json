@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-hotel-price-monitoring",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Hotel price monitoring on Google Hotels with the Apify Google Hotels Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-hotel-price-monitoring",
+      "source": "./apify-hotel-price-monitoring",
+      "skills": "./",
+      "description": "Hotel price monitoring on Google Hotels. Poll a destination and stay dates on a schedule, snapshot numeric nightly and total rates per property, and diff snapshots on property token for rate drop alerts and competitor watching.",
+      "keywords": ["apify", "google-hotels", "hotels", "price-monitoring", "rate-tracking", "json", "travel", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
