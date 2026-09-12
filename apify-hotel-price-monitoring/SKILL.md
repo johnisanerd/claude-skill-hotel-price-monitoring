@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "hotel price monitoring, hotel rate tracking, price drop alerts, competitor rate watch, scheduled hotel scrape, google hotels, apify"
 ---
 
 # Hotel Price Monitoring: Rate Snapshots From Google Hotels
