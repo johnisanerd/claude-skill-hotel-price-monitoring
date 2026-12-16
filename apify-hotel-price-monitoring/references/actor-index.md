@@ -11,7 +11,6 @@ The primary Actor for this skill, plus the travel-data Actors worth chaining whe
 | User intent | Actor ID | Notes |
 |-------------|----------|-------|
 | Monitor airfare for the same trip window | `johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search` | Pair rate alerts with flight price checks for total trip cost. |
-| Pick which markets to monitor | `johnvc/google-travel-explore-api` | Destination discovery before committing a monitor to a market. |
 | Context around a monitored property | `johnvc/google-local-api` | Nearby restaurants and attractions for market reports. |
 
 ## How to extend
